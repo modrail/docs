@@ -264,10 +264,9 @@ fn nested_capabilities_are_discovered_validated_and_archived() {
         show(&root.path().to_string_lossy(), "payments/card", false).unwrap(),
         0
     );
-    assert!(
-        validate_spec_tree(root.path(), no_schema_check)
-            .unwrap()
-            .is_empty()
+    assert_eq!(
+        validate_spec_tree(root.path(), no_schema_check).unwrap(),
+        [] as [crate::spec::SpecViolation; 0]
     );
 
     archive(

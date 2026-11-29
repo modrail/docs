@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Fix the clippy findings of Rust 1.100: drop the unused `console` dependency, and make `regex` and `serde_json` part of the `lifecycle` feature.
 - Fix the identity tests to expect the versioned display names the synced `author-identity.py` derives (`Claude Fable 5.2`, not `Claude`).
 
 ## [0.1.0] - 2026-07-25
